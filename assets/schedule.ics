@@ -1,0 +1,387 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//songtalad.com//schedule//TH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:ส่องตลาดโลก · กำหนดออก
+X-WR-TIMEZONE:Asia/Bangkok
+BEGIN:VEVENT
+UID:2027-01-11-080119@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:ส่องตลาดโลก ฉบับที่ 1: มะพร้าวสด
+DESCRIPTION:รายงานโอกาสการค้า มะพร้าวสด (พิกัด 080119) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-210111@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:ส่องตลาดโลก ฉบับที่ 2: กาแฟสำเร็จรูป
+DESCRIPTION:รายงานโอกาสการค้า กาแฟสำเร็จรูป (พิกัด 210111) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-200819@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:ส่องตลาดโลก ฉบับที่ 3: ถั่วอบ
+DESCRIPTION:รายงานโอกาสการค้า ถั่วอบ (พิกัด 200819) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-340111@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:ส่องตลาดโลก ฉบับที่ 4: สบู่ก้อน
+DESCRIPTION:รายงานโอกาสการค้า สบู่ก้อน (พิกัด 340111) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-330410@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:ส่องตลาดโลก ฉบับที่ 5: ลิป
+DESCRIPTION:รายงานโอกาสการค้า ลิป (พิกัด 330410) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-091011@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:ส่องตลาดโลก ฉบับที่ 6: ขิง
+DESCRIPTION:รายงานโอกาสการค้า ขิง (พิกัด 091011) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-040690@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:ส่องตลาดโลก ฉบับที่ 7: ชีส
+DESCRIPTION:รายงานโอกาสการค้า ชีส (พิกัด 040690) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-200880@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:ส่องตลาดโลก ฉบับที่ 8: สตรอว์เบอร์รีแปรรูป
+DESCRIPTION:รายงานโอกาสการค้า สตรอว์เบอร์รีแปรรูป (พิกัด 200880) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-340600@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:ส่องตลาดโลก ฉบับที่ 9: เทียน
+DESCRIPTION:รายงานโอกาสการค้า เทียน (พิกัด 340600) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-441919@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:ส่องตลาดโลก ฉบับที่ 10: ภาชนะไม้ไผ่
+DESCRIPTION:รายงานโอกาสการค้า ภาชนะไม้ไผ่ (พิกัด 441919) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-040510@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:ส่องตลาดโลก ฉบับที่ 11: เนย
+DESCRIPTION:รายงานโอกาสการค้า เนย (พิกัด 040510) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26-080132@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:ส่องตลาดโลก ฉบับที่ 12: เม็ดมะม่วงหิมพานต์
+DESCRIPTION:รายงานโอกาสการค้า เม็ดมะม่วงหิมพานต์ (พิกัด 080132) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-070519@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:ส่องตลาดโลก ฉบับที่ 13: ผักกาดหอม
+DESCRIPTION:รายงานโอกาสการค้า ผักกาดหอม (พิกัด 070519) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-330129@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:ส่องตลาดโลก ฉบับที่ 14: น้ำมันหอมระเหย
+DESCRIPTION:รายงานโอกาสการค้า น้ำมันหอมระเหย (พิกัด 330129) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-482370@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:ส่องตลาดโลก ฉบับที่ 15: บรรจุภัณฑ์เยื่อกระดาษ
+DESCRIPTION:รายงานโอกาสการค้า บรรจุภัณฑ์เยื่อกระดาษ (พิกัด 482370) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-070959@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:ส่องตลาดโลก ฉบับที่ 16: เห็ดสด
+DESCRIPTION:รายงานโอกาสการค้า เห็ดสด (พิกัด 070959) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-02-030487@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:ส่องตลาดโลก ฉบับที่ 17: ทูน่าแล่แช่แข็ง
+DESCRIPTION:รายงานโอกาสการค้า ทูน่าแล่แช่แข็ง (พิกัด 030487) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-03-210610@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:ส่องตลาดโลก ฉบับที่ 18: โปรตีนจากพืช
+DESCRIPTION:รายงานโอกาสการค้า โปรตีนจากพืช (พิกัด 210610) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-04-960200@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:ส่องตลาดโลก ฉบับที่ 19: งานแกะสลัก
+DESCRIPTION:รายงานโอกาสการค้า งานแกะสลัก (พิกัด 960200) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-441990@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:ส่องตลาดโลก ฉบับที่ 20: ภาชนะไม้
+DESCRIPTION:รายงานโอกาสการค้า ภาชนะไม้ (พิกัด 441990) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-040900@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ส่องตลาดโลก ฉบับที่ 21: น้ำผึ้ง
+DESCRIPTION:รายงานโอกาสการค้า น้ำผึ้ง (พิกัด 040900) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-200820@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:ส่องตลาดโลก ฉบับที่ 22: สับปะรดแปรรูป
+DESCRIPTION:รายงานโอกาสการค้า สับปะรดแปรรูป (พิกัด 200820) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-090210@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:ส่องตลาดโลก ฉบับที่ 23: ชาเขียว
+DESCRIPTION:รายงานโอกาสการค้า ชาเขียว (พิกัด 090210) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-670290@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:ส่องตลาดโลก ฉบับที่ 24: ดอกไม้ประดิษฐ์
+DESCRIPTION:รายงานโอกาสการค้า ดอกไม้ประดิษฐ์ (พิกัด 670290) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-420292@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:ส่องตลาดโลก ฉบับที่ 25: กระเป๋าผ้าและพลาสติก
+DESCRIPTION:รายงานโอกาสการค้า กระเป๋าผ้าและพลาสติก (พิกัด 420292) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-120991@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:ส่องตลาดโลก ฉบับที่ 26: เมล็ดพันธุ์ผัก
+DESCRIPTION:รายงานโอกาสการค้า เมล็ดพันธุ์ผัก (พิกัด 120991) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-071390@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:ส่องตลาดโลก ฉบับที่ 27: ถั่วแห้ง
+DESCRIPTION:รายงานโอกาสการค้า ถั่วแห้ง (พิกัด 071390) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-17-091030@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:ส่องตลาดโลก ฉบับที่ 28: ขมิ้นชัน
+DESCRIPTION:รายงานโอกาสการค้า ขมิ้นชัน (พิกัด 091030) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-330510@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:ส่องตลาดโลก ฉบับที่ 29: แชมพู
+DESCRIPTION:รายงานโอกาสการค้า แชมพู (พิกัด 330510) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-691390@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:ส่องตลาดโลก ฉบับที่ 30: ของตกแต่งเซรามิก
+DESCRIPTION:รายงานโอกาสการค้า ของตกแต่งเซรามิก (พิกัด 691390) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-22-180500@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:ส่องตลาดโลก ฉบับที่ 31: ผงโกโก้
+DESCRIPTION:รายงานโอกาสการค้า ผงโกโก้ (พิกัด 180500) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-080212@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:ส่องตลาดโลก ฉบับที่ 32: อัลมอนด์
+DESCRIPTION:รายงานโอกาสการค้า อัลมอนด์ (พิกัด 080212) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-190120@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:ส่องตลาดโลก ฉบับที่ 33: แป้งผสมสำเร็จรูป
+DESCRIPTION:รายงานโอกาสการค้า แป้งผสมสำเร็จรูป (พิกัด 190120) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-691200@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:ส่องตลาดโลก ฉบับที่ 34: ภาชนะเซรามิก
+DESCRIPTION:รายงานโอกาสการค้า ภาชนะเซรามิก (พิกัด 691200) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-441911@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:ส่องตลาดโลก ฉบับที่ 35: เขียงไม้ไผ่
+DESCRIPTION:รายงานโอกาสการค้า เขียงไม้ไผ่ (พิกัด 441911) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-190531@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ส่องตลาดโลก ฉบับที่ 36: บิสกิต
+DESCRIPTION:รายงานโอกาสการค้า บิสกิต (พิกัด 190531) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-02-180620@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:ส่องตลาดโลก ฉบับที่ 37: ช็อกโกแลต
+DESCRIPTION:รายงานโอกาสการค้า ช็อกโกแลต (พิกัด 180620) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-110819@songtalad.com
+DTSTAMP:20261228T045103Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:ส่องตลาดโลก ฉบับที่ 38: แป้งชนิดอื่น
+DESCRIPTION:รายงานโอกาสการค้า แป้งชนิดอื่น (พิกัด 110819) ออกวันนี้ที่ https://songtalad.com
+URL:https://songtalad.com
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
