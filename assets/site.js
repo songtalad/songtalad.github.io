@@ -50,9 +50,10 @@ var ST = (function () {
       '<div><div class="meta">' + sideChip(it) + ' ' + th(it.date) + ' · ฉบับที่ ' + it.issue + '</div><h3>' + esc(it.name) + '</h3><p>' + esc(it.headline) + '</p></div></a>';
   }
   function row(it) {
+    var pic = it.photo ? '<img class="rt" loading="lazy" src="' + B + 'assets/photo/' + it.hs + '-t.jpg" alt="">' : '<span class="rt"></span>';
     var name = it.name === 'จะประกาศ' ? '<span class="tbc">สินค้าจะประกาศภายหลัง</span>' : '<b>' + esc(it.name) + '</b> <span class="hs">พิกัด ' + it.hs + '</span> ' + sideChip(it);
     var cal = it.name === 'จะประกาศ' ? '' : '<a class="cal" href="' + gcal(it) + '" target="_blank" rel="noopener">+ ปฏิทิน</a>';
-    return '<li><span class="dt">' + th(it.date) + '</span><span class="nm">' + name + '</span>' + cal + '</li>';
+    return '<li>' + pic + '<span class="dt">' + th(it.date) + '</span><span class="nm">' + name + '</span>' + cal + '</li>';
   }
   function schedule(list) {
     if (!list.length) return '<p class="note">ยังไม่มีกำหนดออกใหม่</p>';
@@ -107,6 +108,14 @@ var ST = (function () {
       icsLinks();
       load(function (items) {
         search(items); prelaunch(items);
+        var mo = $('#mosaic'); if (mo) {
+          var pool = released(items).concat(upcoming(items)).filter(function (it) { return it.photo; }).slice(0, 6);
+          mo.innerHTML = pool.map(function (it) {
+            var t0 = d(it.date), tag = t0.getUTCDate() + ' ' + MON[t0.getUTCMonth() + 1];
+            var h = out(it) ? link(it) : B + 'schedule/index.html' + keep;
+            return '<a href="' + h + '"><img src="' + B + 'assets/photo/' + it.hs + '-t.jpg" alt=""><span><b>' + esc(it.name) + '</b><small>' + (out(it) ? 'ฉบับที่ ' + it.issue : 'ออก ' + tag) + '</small></span></a>';
+          }).join('');
+        }
         var r = released(items).slice(0, 3);
         if (r.length) $('#latest').innerHTML = r.map(card).join(''); else $('#latestsec').style.display = 'none';
         $('#upcoming').innerHTML = schedule(upcoming(items, 10));
@@ -121,13 +130,7 @@ var ST = (function () {
           $('#chips').innerHTML = chips.map(function (c) { return '<button class="chip' + (c[0] === f ? ' on' : '') + '" data-f="' + c[0] + '">' + c[1] + '</button>'; }).join('');
           var l = r.filter(function (it) { return f === 'all' || it.side === f || it.sector === f; });
           if (!r.length) { $('#archive').innerHTML = '<p class="note">ฉบับแรกออก ' + th(items[0].date) + ' · <a href="' + B + 'schedule/index.html' + keep + '">ดูกำหนดออก</a></p>'; return; }
-          var h = '', m = '';
-          l.forEach(function (it) {
-            var k = it.date.slice(0, 7);
-            if (k !== m) { if (m) h += '</div>'; m = k; var t = d(it.date); h += '<h2 class="mo">' + MONL[t.getUTCMonth() + 1] + ' ' + (t.getUTCFullYear() + 543) + '</h2><div class="cards">'; }
-            h += card(it);
-          });
-          $('#archive').innerHTML = l.length ? h + '</div>' : '<p class="note">ยังไม่มีรายงานในกลุ่มนี้</p>';
+          $('#archive').innerHTML = l.length ? '<div class="cards">' + l.map(card).join('') + '</div>' : '<p class="note">ยังไม่มีรายงานในกลุ่มนี้</p>';
         }
         $('#chips').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { f = b.dataset.f; draw(); } });
         draw();
