@@ -82,3 +82,9 @@ footer p{margin:4px 0}.fine{color:var(--mute);font-size:13px}
 }
 .strip{margin:10px 0 14px;position:relative}.strip img{width:100%;height:auto;aspect-ratio:1600/480;object-fit:cover;border-radius:14px;display:block}
 .strip figcaption{position:absolute;right:12px;bottom:8px;color:#fff;font-size:12px;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.gl{list-style:none;margin:0;padding:0;background:#fff;border:1px solid var(--line);border-radius:14px}
+.gl li{padding:10px 14px;border-top:1px solid var(--line)}.gl li:first-child{border-top:0}
+.gl b{display:block;color:var(--g)}.gl span{display:block;font-size:15.5px}.gl span a{font-size:14px;margin-left:4px}
+.gl small{display:block;font-size:13px;color:var(--mute);margin-top:2px}.gl small a{margin-right:8px}
+#gq{margin:8px 0 4px}
+.prose{max-width:720px}.prose h2{color:var(--g);font-size:21px;margin:24px 0 6px}.prose li{margin:4px 0}

@@ -133,6 +133,14 @@ var ST = (function () {
         draw();
       });
     },
+    glossary: function () {
+      document.querySelectorAll('a.gi').forEach(function (a) { if (!live(a.dataset.date)) a.remove(); });
+      document.querySelectorAll('.gl small').forEach(function (s) { if (!s.querySelector('a')) s.remove(); });
+      var q = $('#gq'); q.addEventListener('input', function () {
+        var v = q.value.trim().toLowerCase();
+        document.querySelectorAll('.gl li').forEach(function (li) { li.style.display = !v || li.dataset.s.indexOf(v) >= 0 ? '' : 'none'; });
+      });
+    },
     schedule: function () { icsLinks(); load(function (items) { $('#upcoming').innerHTML = schedule(upcoming(items)); }); },
     report: function () {
       var a = $('article.rep');
