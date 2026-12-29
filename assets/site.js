@@ -37,7 +37,7 @@ var ST = (function () {
   var DATA = null;
   function load(cb) {
     if (DATA) return cb(DATA);
-    fetch(B + 'assets/data.json').then(function (r) { return r.json(); }).then(function (j) { DATA = j; cb(j); });
+    fetch(B + 'assets/data.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { DATA = j; cb(j); });
   }
   function upcoming(items, n) {
     return items.filter(function (it) { return !out(it) && it.date >= TODAY; }).slice(0, n || 1e9);
