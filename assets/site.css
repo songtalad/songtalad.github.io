@@ -121,3 +121,4 @@ nav a{font-size:16px;padding:7px 12px}
 @media (max-width:760px){.bn{grid-template-columns:minmax(0,1fr);gap:22px}.banner{padding:26px 0 28px}.bl .big{width:96px;height:96px}.bn1{font-size:38px}}
 .bn5{font-size:clamp(16px,2vw,19px);font-weight:600;margin-top:10px;color:#FCE7BF}.bn4{margin-top:2px}
 .bn3{font-size:clamp(15px,1.8vw,18px);padding:4px 16px}
+.bn3{margin-top:12px}
